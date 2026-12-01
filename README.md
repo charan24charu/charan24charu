@@ -6,6 +6,8 @@
 ⚡ Passionate about writing clean code and solving problems efficiently</br>
 📫 Reach me at charan.24.in@gmail.com</br>
 
+Portfolio
+
 
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_charan.24_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/charan-g-242004c ) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:charan.24.in@gmail.com) 
