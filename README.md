@@ -6,7 +6,7 @@
 ⚡ Passionate about writing clean code and solving problems efficiently.</br>
 📫 Reach me at charan.24.in@gmail.com</br>
 
-Portfolio Link {-----}
+Portfolio Link {-----}.
 
 
 ## 🌐 Socials:
