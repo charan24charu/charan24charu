@@ -1,4 +1,4 @@
-.# <h1>💫 Hi there, I'm Charan G 👋</h1>
+# <h1>💫 Hi there, I'm Charan G 👋</h1>
 🎓 B.E. in Electronics and Communication Engineering, RR Institute of Technology (2022–2026)</br>
 💻 Software Engineering with hands-on experience building full-stack applications.</br>
 🌱 Currently strengthening my skills in System Design, DevOps.</br>
